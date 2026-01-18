@@ -1,0 +1,119 @@
+.about {
+    background-color: var(--color-bg-secondary);
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.bio {
+    max-width: 700px;
+}
+
+.bio p {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+    margin-bottom: 1.25rem;
+}
+
+.bio strong {
+    color: var(--color-text-primary);
+}
+
+.highlight {
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
+.languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--color-border);
+}
+
+.languageLabel {
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.language {
+    font-size: 0.9375rem;
+    color: var(--color-text-secondary);
+}
+
+.statsGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.statCard {
+    background-color: var(--color-bg-card);
+    padding: 1.75rem;
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-border);
+    transition: all var(--transition-base);
+}
+
+.statCard:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.statValue {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--color-accent);
+    margin-bottom: 0.5rem;
+}
+
+.statLabel {
+    font-size: 0.9375rem;
+    color: var(--color-text-secondary);
+    font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+    .content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .statsGrid {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .statCard {
+        flex: 1;
+        min-width: 150px;
+        max-width: 200px;
+    }
+}
+
+@media (max-width: 640px) {
+    .statsGrid {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .statCard {
+        max-width: none;
+    }
+
+    .languages {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
